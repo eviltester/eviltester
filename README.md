@@ -3,6 +3,7 @@ I'm Alan Richardson:
 - A Software Developer with experience in Kotlin, Java, AWS, Python, TypeScript, Javascript, HTML.
 - An experienced Agile consultant helping teams improve their development processes.
 - An experienced Keynote Speaker and Trainer [talks list](https://www.eviltester.com/conference/)
+   - [Evil Tester Talks Archive](https://eviltester.github.io/eviltester-talks/)
 - Experienced in Testing - Automating, Security and Performance Testing, Technical Web and API Exploratory Testing.
 - Experienced in DevRel - creating educational and marketing content - blogs, ebooks, podcasts, videos, tutorials, training.
 - Experienced in Marketing - worked professionally in Marketing for Software Development tools - digital marketing, ads, PR.
@@ -26,6 +27,12 @@ Sites:
 - [EvilTester.com](https://eviltester.com)
 - [Talotics](https://talotics.com)
 - [YouTube](https://youtube.com/@eviltester)
+
+Games:
+
+- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
+- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
+- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/)
 
 # What I do - [EvilTester.com](https://eviltester.com)
 
