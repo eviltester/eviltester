@@ -1,136 +1,67 @@
-I'm Alan Richardson:
+[![Alan Richardson, Evil Tester. Developer, tester, author and trainer.](assets/profile.svg)](https://www.eviltester.com/)
 
-- A Software Developer with experience in Kotlin, Java, AWS, Python, TypeScript, Javascript, HTML.
-- An experienced Agile consultant helping teams improve their development processes.
-- An experienced Keynote Speaker and Trainer [talks list](https://www.eviltester.com/conference/)
-   - [Evil Tester Talks Archive](https://eviltester.github.io/eviltester-talks/)
-- Experienced in Testing - Automating, Security and Performance Testing, Technical Web and API Exploratory Testing.
-- Experienced in DevRel - creating educational and marketing content - blogs, ebooks, podcasts, videos, tutorials, training.
-- Experienced in Marketing - worked professionally in Marketing for Software Development tools - digital marketing, ads, PR.
+I write software and help teams test it. Sometimes I put the bugs in on purpose.
 
-I'm available for consultancy and interesting projects, contact me on [LinkedIn](https://www.linkedin.com/in/eviltester/)
+**[Browse showcase projects](https://eviltester.github.io/)** · [Work with me](https://www.eviltester.com/page/contact/) · [LinkedIn](https://www.linkedin.com/in/eviltester/) · [EvilTester.com](https://www.eviltester.com/)
 
-Support my open source work via: [Patreon](https://patreon.com/eviltester), [Github Sponsors](https://github.com/sponsors/eviltester)
+## Try something I built
 
-Public apps:
-
-- [BoomStash.com](https://boomstash.com)
-- [APIChallenges.com](https://apichallenges.com)
-- [TesterHQ.com](https://testerhq.com)
-- [AnyWayData.com](https://anywaydata.com)
-- [Test Pages](https://testpages.eviltester.com)
-- [The Pulper](https://thepulper.eviltester.com)
-- [AI Supported Learning](https://ai-supported-learning.lovable.app/)
-- [GEM Guitar Tools](https://eviltester.github.io/gem-guitar-tools/) | [[src](https://github.com/eviltester/gem-guitar-tools)]
-- [Notion Relationship Explorer](https://eviltester.github.io/notion-ui/)
-
-Sites:
-
-- [EvilTester.com](https://eviltester.com)
-- [Talotics](https://talotics.com)
-- [YouTube](https://youtube.com/@eviltester)
-- [Black Ops Testing](https://eviltester.github.io/blackopstestingwebsite/) | [[src](https://github.com/eviltester/blackopstestingwebsite)]
-
-
-# What I do - [EvilTester.com](https://eviltester.com)
+Can you make [this seven-character validator](https://eviltester.github.io/7charval/) accept an invalid input?
 
 <table>
-<tr><td>    
-
-- **Sharing content** describing lessons learned from experience on my blog
-    - [eviltester.com/blog](https://eviltester.com/blog)
-- **Helping teams** improve their **Testing, Automating and Software Development**.
-    - **Consulting** via [compendiumdev.co.uk](https://compendiumdev.co.uk)
-- **Improving companies** use of **Digital Marketing**, and blogging about lessons learned.
-    - [talotics.com](https://talotics.com)
-- **Creating YouTube videos** to help make technical concepts easy to understand.
-    - [youtube.com/user/eviltestervideos](https://youtube.com/user/eviltestervideos)
-- **Online Training** on Testing, Automating, Programming, and more... **10+ courses**.
-    - [eviltester.com/page/onlinetraining/courses/](https://www.eviltester.com/page/onlinetraining/courses/)
-- **Author** of books on programming, testing and automating
-    - [eviltester.com/page/books/](https://www.eviltester.com/page/books/)
-</td>
-<td>
-
-**Contact**
-
-- [@EvilTester](https://twitter.com/eviltester) on Twitter
-- [linkedin.com/in/eviltester](https://www.linkedin.com/in/eviltester/)
-- [@EvilTester](https://www.instagram.com/eviltester/) on Instagram
-
-[Blog](https://eviltester.com/blog) at [EvilTester.com](https://eviltester.com)
-
-[Contact Me](https://www.eviltester.com/page/contact/) or [Join my Mailing List](https://www.eviltester.com/page/emaillist/)
-</td>
-</tr>
-</table>
-
-
-
-## Creations
-
-Games:
-
-- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game | [[src](https://github.com/eviltester/tunnel-maze-zoom)]
-- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/) | [[src](https://github.com/eviltester/christmas-tree-game)]
-- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/) | [[src](https://github.com/eviltester/3dspacegame)]
-- [Zone of Battle 2D (Vector Tank Game)](https://eviltester.github.io/2dvectortankgame/) | [[src](https://github.com/eviltester/2dvectortankgame)]
-
-
-<table>
-<tr><td>  
-
-**Programmer of Useful Tools**
-
-- [AnyWayData.com](https://anywaydata.com) | [[src](https://github.com/eviltester/grid-table-editor)]
-    - generate, edit and convert table based data.
-- [Counterstring chrome extension](https://www.eviltester.com/page/tools/counterstringjs/) | [[src]](https://github.com/eviltester/counterstringjs)
-- [Exploratory Testing Chrome Extension](https://www.eviltester.com/page/tools/observatron/) | [[src]](https://github.com/eviltester/observatron)
-- [Text to image generation tool](https://talotics.com/apps/textimagertool/text-imager-tool/) | [[src](https://github.com/eviltester/textrenderer)]
-- [TweetStorm Generator](https://talotics.com/apps/tweetstormer/tweetstorm-tool/) | [[src](https://github.com/talotics/tweetstormer)]
-
-</td><td>
-
-**Motivational Slogans To Test By**
-
-- [The Evil Tester Sloganizer](https://www.eviltester.com/sloganizer) | [[src](https://github.com/eviltester/TestingApp/tree/master/java/testingapps/compendiumdevapps/src/main/resources/web/apps/sloganizer/version)]
-
-</td>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://apichallenges.com/"><img src="https://eviltester.github.io/screenshots/api-challenges.png" alt="API simulator and practice challenges" width="100%"></a><br>
+    <strong><a href="https://apichallenges.com/">API Challenges</a></strong> · <a href="https://github.com/eviltester/apichallenges">Source</a><br>
+    Send requests to a REST API and solve challenges.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://testpages.eviltester.com/"><img src="https://eviltester.github.io/screenshots/test-pages.png" alt="Web testing exercises on Test Pages" width="100%"></a><br>
+    <strong><a href="https://testpages.eviltester.com/">Test Pages</a></strong><br>
+    Try a testing exercise in your browser.
+  </td>
 </tr>
 <tr>
-<td>
-    
-**Programmer of Apps to help you practice your Testing and Automating**
-
-- [API Challenges](https://apichallenges.com/) | [[src](https://github.com/eviltester/apichallenges)]
-- [Test Pages Compendium](https://testpages.eviltester.com/) | [[src](https://github.com/eviltester/TestingApp/tree/master/java/testingapps/seleniumtestpages)]
-- [The Pulper](https://thepulper.herokuapp.com) | [[src](https://github.com/eviltester/TestingApp/tree/master/java/testingapps/thepulper)]
-- [Rest Listicator API](http://rest-list-system.herokuapp.com/listicator/) | [[src](https://github.com/eviltester/TestingApp/tree/master/java/testingapps/restlisticator)]
-- [Buggy Games and Web Apps](https://eviltester.github.io/TestingApp/) | [[src](https://github.com/eviltester/TestingApp/tree/master/java/testingapps/compendiumdevapps/src/main/resources/web)]
-- [Compendium of Testing apps](https://github.com/eviltester/TestingApp) includes, The Pulper, Listicator, Test Pages, Buggy Games, and more
-- [Simple Todo List](https://eviltester.github.io/simpletodolist/todolists.html) | [[src](https://github.com/eviltester/simpletodolist)]
-- [REST Mud](https://www.compendiumdev.co.uk/page.php?title=restmud) A Multi-User Text Adventure Game | [[src](https://github.com/eviltester/restmud)]
-
-[More applications](https://www.eviltester.com/page/tools/)
-    
-</td><td>
-    
-**Source Code Examples for Study**
-
-- [WebDriver with Java FAQs](https://github.com/eviltester/webdriverjavafaqs)
-- [API Automation](https://github.com/eviltester/automating-rest-api)
-- [JUnit Examples](https://eviltester.github.io/junitexamples/) | [[src](https://github.com/eviltester/junitexamples)]
-- [Java Automation Libraries](https://github.com/eviltester/libraryexamples)
-- [Start Using Selenium WebDriver](https://github.com/eviltester/startUsingSeleniumWebDriver)
-- [Start Using JUnit](https://github.com/eviltester/startUsingJavaJUnit)
-- [KeyWord Driven Automating Framework Demystified](https://github.com/eviltester/keywordDrivenAutomatingDrafts)
-- [Java For Testers Source Code](https://github.com/eviltester/javaForTestersCode)
-    
-[More projects in the repo list](https://github.com/eviltester?tab=repositories)
-
-</td>
+  <td width="50%" valign="top">
+    <a href="https://anywaydata.com/"><img src="https://eviltester.github.io/screenshots/grid-table-editor.png" alt="Grid with sample test data" width="100%"></a><br>
+    <strong><a href="https://anywaydata.com/">AnyWayData</a></strong> · <a href="https://github.com/eviltester/grid-table-editor">Source</a><br>
+    Turn a CSV file into test data for an API.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://www.eviltester.com/page/tools/observatron/"><img src="https://raw.githubusercontent.com/eviltester/observatron/master/release/menu-screenshot-640-400.png" alt="Observatron screenshot options in Chrome" width="100%"></a><br>
+    <strong><a href="https://www.eviltester.com/page/tools/observatron/">Observatron</a></strong> · <a href="https://github.com/eviltester/observatron">Source</a><br>
+    Capture notes and screenshots as you test.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://boomstash.com/"><img src="https://eviltester.github.io/screenshots/boomstash.png" alt="A selection of recommended podcast episodes" width="100%"></a><br>
+    <strong><a href="https://boomstash.com/">BoomStash</a></strong><br>
+    Find your next podcast with AI summaries.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://eviltester.github.io/tunnel-maze-zoom/"><img src="https://eviltester.github.io/screenshots/tunnel-maze-zoom.png" alt="A ship racing through a neon tunnel" width="100%"></a><br>
+    <strong><a href="https://eviltester.github.io/tunnel-maze-zoom/">Tunnel Maze Zoom</a></strong> · <a href="https://github.com/eviltester/tunnel-maze-zoom">Source</a><br>
+    Dodge obstacles and race to the warp gate.
+  </td>
 </tr>
 </table>
 
+## Learn with me
 
+- **Read** [my books](https://www.eviltester.com/page/books/) on exploratory testing, programming and API automation.
+- **Watch** [conference talks](https://eviltester.github.io/eviltester-talks/), [YouTube demos](https://www.youtube.com/@eviltester) or [online courses](https://www.eviltester.com/page/onlinetraining/courses/).
+- **Listen** to [The Evil Tester Show](https://www.eviltester.com/show/).
+- **Code** along with [JUnit examples](https://eviltester.github.io/junitexamples/) and [REST API automation in Java](https://github.com/eviltester/automating-rest-api).
 
+## After hours
+
+I also build browser games. Try [Zone of Battle 2D](https://eviltester.github.io/2dvectortankgame/), [3D Vector Space Shooter](https://eviltester.github.io/3dspacegame/) or [Christmas Tree Light Up](https://eviltester.github.io/christmas-tree-game/).
+
+---
+
+**Work with me** · I consult and train teams on exploratory testing, API testing and automation. [Get in touch](https://www.eviltester.com/page/contact/).
+
+**My toolkit** · Java, Kotlin, JavaScript, TypeScript, Python and AWS
+
+**Support my work** · [Patreon](https://www.patreon.com/eviltester) · [GitHub Sponsors](https://github.com/sponsors/eviltester)

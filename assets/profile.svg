@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 240" width="1120" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">Alan Richardson · Evil Tester</title>
+  <desc id="desc">Software developer, tester, author and trainer. A pixel-art computer and joystick display the Evil Tester mascot.</desc>
+  <defs>
+    <pattern id="paper" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#dedcd4"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="240" rx="15" fill="#f6f5ef"/>
+  <rect x="672" width="448" height="240" rx="15" fill="url(#paper)"/>
+  <g transform="translate(41 34) scale(2)" shape-rendering="crispEdges">
+    <path fill="#ec4433" d="M1 0h2v2h2v2h8V2h2V0h2v6h-1v1h2v5h-2v2h-2v2H4v-2H2v-2H0V7h2V6H1z"/>
+    <path fill="#211f21" d="M3 7h2v1h2v3H4V9H3zm12 0h-2v1h-2v3h3V9h1zM6 12h6v1H6z"/>
+  </g>
+  <text x="92" y="60" font-family="monospace" font-size="26" letter-spacing="3" font-weight="bold" fill="#a52c22">EVIL TESTER</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="38" y="148" font-size="79" fill="#202024" font-weight="700" letter-spacing="-4">Alan Richardson</text>
+    <rect x="613" y="136" width="12" height="12" fill="#ed4838"/>
+    <text x="43" y="199" font-size="30" letter-spacing="-.65" fill="#404147">Developer · Tester · Author · Trainer</text>
+  </g>
+  <g transform="translate(684 20) scale(2.55)" shape-rendering="crispEdges">
+    <defs>
+      <pattern id="keys" width="5" height="4" patternUnits="userSpaceOnUse">
+        <path fill="#27262b" d="M0 0h4v2H0z"/>
+      </pattern>
+      <pattern id="dots" width="2" height="2" patternUnits="userSpaceOnUse">
+        <path fill="#222126" d="M0 0h1v1H0z"/>
+      </pattern>
+      <path id="spark" d="M4 0h2v3h1v1h3v2H7v1H6v3H4V7H3V6H0V4h3V3h1z"/>
+    </defs>
+    <g fill="#242327">
+      <path fill="#d8d7cd" d="M8 68h142v2h6v2H98v2H42v-2H16v-2H8z"/>
+      <path d="M6 67h142v1H6zm146 0h5v1h-5z"/>
+      <!-- Cable and plug -->
+      <path d="M42 60H29v-2H17v-2h-4v-2h-2v-8h2v-3h3v-2h15v2H17v2h-2v2h-2v6h2v2h4v1h11v2h12zm64-7h32v-3h3v-7h-3v-2h-10v-2h11v2h4v10h-2v2h-3v2h-32z"/>
+      <!-- Computer case -->
+      <path d="M46 5h57v2h4v2h4v3h3v3h2v32h-2v3h-5v3h3v11h-3v3H41v-3h-2V53h3v-3h3v-2h-3V9h2V7h2z"/>
+      <path fill="#aaa9a4" d="M101 8h5v3h4v3h3v3h1v29h-3v2h-11zM47 49h60v4H47z"/>
+      <path fill="url(#dots)" d="M104 32h10v14h-10z"/>
+      <path fill="#f0eee4" d="M46 8h54v2h2v36h-2v2H46v-2h-2V10h2z"/>
+      <path fill="#fff" d="M46 8h54v2H46v35h-2V10h2z"/>
+      <path fill="#cbc9bf" d="M100 11h2v35h-2v2H46v-2h54z"/>
+      <path d="M102 10h2v37h-2zm4 9h1v8h-1zm3 2h1v8h-1zm3 2h1v8h-1z"/>
+      <!-- Screen -->
+      <path d="M51 12h44v2h2v25h-2v2H51v-2h-2V14h2z"/>
+      <path fill="#585858" d="M51 14h44v2H53v20h-2z"/>
+      <path fill="#fff" d="M54 17h5v1h-4v3h-1z"/>
+      <path fill="#ed4838" d="M63 18h3v3h2v2h10v-2h2v-3h3v8h-1v1h2v5h-2v2h-3v2H67v-2h-3v-2h-2v-5h2v-1h-1z"/>
+      <path d="M65 26h3v1h2v4h-4v-3h-1zm16 0h-3v1h-2v4h4v-3h1zM70 32h6v1h-6zM49 43h10v2H49z"/>
+      <path fill="#ec4433" d="M92 43h4v2h-4z"/>
+      <!-- Disk drive -->
+      <path fill="#e6e4da" d="M41 54h60v10H41z"/>
+      <path fill="#aba99e" d="M102 54h8v9h-8z"/>
+      <path d="M45 57h13v1H45zm0 3h13v1H45zm30-3h22v2H75zm18 4h4v2h-4z"/>
+      <path fill="#ed4838" d="M67 57h4v3h-4z"/>
+      <!-- Floppy disk -->
+      <path d="M20 48h18v2h2v17H20z"/>
+      <path fill="#ef4936" d="M22 50h14v2h2v14H22z"/>
+      <path d="M25 50h10v6H25zm-1 9h12v7H24z"/>
+      <path fill="#faf7e9" d="M27 50h5v4h-5zm-1 11h8v5h-8z"/>
+      <path fill="#9e9c96" d="M27 62h6v1h-6zm0 2h4v1h-4z"/>
+      <!-- Keyboard -->
+      <path d="M47 62h49v2h2v2h2v2h2v5H41v-5h2v-2h2v-2h2z"/>
+      <path fill="#f7f5ec" d="M48 64h47v2h2v2h2v2H44v-2h2v-2h2z"/>
+      <path fill="url(#keys)" d="M48 64h47v2h2v3H46v-3h2z"/>
+      <path fill="#afa99f" d="M43 70h57v1H43z"/>
+      <!-- Joystick -->
+      <path d="M127 36h7v21h-7zM119 55h21v3h2v2h2v7h-30v-7h2v-2h3z"/>
+      <path fill="#e2e0d4" d="M120 57h19v2h2v2h-24v-1h2v-1h1z"/>
+      <path fill="#908e8d" d="M116 63h25v2h-25zM129 43h2v12h-2z"/>
+      <path d="M125 33h2v-2h7v2h3v3h1v6h-2v2h-2v2h-7v-2h-3v-3h-1v-6h2zm0 24h11v2h-11z"/>
+      <path fill="#ed4838" d="M127 33h6v2h2v2h1v4h-2v2h-7v-2h-2v-6h2zm-7 22h4v3h-4z"/>
+      <path fill="#fff7eb" d="M128 35h3v2h-2v2h-2v-3h1z"/>
+      <path fill="#b52517" d="M133 39h3v2h-2v2h-7v-2h6z"/>
+      <!-- Sparks -->
+      <use href="#spark" x="19" y="16" fill="#ed4838"/>
+      <use href="#spark" x="129" y="8" fill="#ed4838"/>
+      <use href="#spark" x="49" y="48" transform="scale(.65)"/>
+      <use href="#spark" x="224" y="38" transform="scale(.65)"/>
+      <path d="M8 32h2v2H8zm24-22h2v2h-2zm91 11h2v2h-2zm26 38h2v2h-2z"/>
+    </g>
+  </g>
+</svg>
