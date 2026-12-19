@@ -1,6 +1,6 @@
 [![Alan Richardson, Evil Tester. Developer, tester, author and trainer.](assets/profile.svg)](https://www.eviltester.com/)
 
-I write software and help teams test it. Sometimes I put the bugs in on purpose.
+I write software and help teams Test and Develop better - I also help them with Software Marketing too. Sometimes I play guitar.
 
 **[Browse showcase projects](https://eviltester.github.io/)** · [Work with me](https://www.eviltester.com/page/contact/) · [LinkedIn](https://www.linkedin.com/in/eviltester/) · [EvilTester.com](https://www.eviltester.com/)
 
