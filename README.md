@@ -21,12 +21,15 @@ Public apps:
 - [Test Pages](https://testpages.eviltester.com)
 - [The Pulper](https://thepulper.eviltester.com)
 - [AI Supported Learning](https://ai-supported-learning.lovable.app/)
+- [GEM Guitar Tools](https://eviltester.github.io/gem-guitar-tools/) | [[src](https://github.com/eviltester/gem-guitar-tools)]
+- [Notion Relationship Explorer](https://eviltester.github.io/notion-ui/)
 
 Sites:
 
 - [EvilTester.com](https://eviltester.com)
 - [Talotics](https://talotics.com)
 - [YouTube](https://youtube.com/@eviltester)
+- [Black Ops Testing](https://eviltester.github.io/blackopstestingwebsite/) | [[src](https://github.com/eviltester/blackopstestingwebsite)]
 
 
 # What I do - [EvilTester.com](https://eviltester.com)
@@ -116,7 +119,7 @@ Games:
 
 - [WebDriver with Java FAQs](https://github.com/eviltester/webdriverjavafaqs)
 - [API Automation](https://github.com/eviltester/automating-rest-api)
-- [JUnit Examples](https://github.com/eviltester/junitexamples)
+- [JUnit Examples](https://eviltester.github.io/junitexamples/) | [[src](https://github.com/eviltester/junitexamples)]
 - [Java Automation Libraries](https://github.com/eviltester/libraryexamples)
 - [Start Using Selenium WebDriver](https://github.com/eviltester/startUsingSeleniumWebDriver)
 - [Start Using JUnit](https://github.com/eviltester/startUsingJavaJUnit)
