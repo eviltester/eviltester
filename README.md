@@ -28,11 +28,6 @@ Sites:
 - [Talotics](https://talotics.com)
 - [YouTube](https://youtube.com/@eviltester)
 
-Games:
-
-- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
-- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
-- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/)
 
 # What I do - [EvilTester.com](https://eviltester.com)
 
@@ -70,6 +65,13 @@ Games:
 
 
 ## Creations
+
+Games:
+
+- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
+- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
+- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/)
+
 
 <table>
 <tr><td>  
